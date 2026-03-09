@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My First Web Page</title>
+
+    <style>
+        body{
+            font-family: Arial;
+            background-color:#f4f4f4;
+            margin:0;
+        }
+
+        header{
+            background:#0a7c7c;
+            color:white;
+            padding:20px;
+            text-align:center;
+        }
+
+        nav{
+            background:#333;
+            padding:10px;
+        }
+
+        nav a{
+            color:white;
+            margin:10px;
+            text-decoration:none;
+        }
+
+        section{
+            padding:20px;
+        }
+
+        table{
+            width:100%;
+            border-collapse:collapse;
+        }
+
+        table, th, td{
+            border:1px solid black;
+            padding:10px;
+        }
+
+        footer{
+            background:#222;
+            color:white;
+            text-align:center;
+            padding:10px;
+        }
+
+        form{
+            background:white;
+            padding:20px;
+            width:300px;
+        }
+
+        input, select{
+            width:100%;
+            margin-bottom:10px;
+            padding:8px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Welcome to My Website</h1>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+</nav>
+
+<section>
+
+<h2>Registration Form</h2>
+
+<form>
+    Name:
+    <input type="text">
+
+    Email:
+    <input type="email">
+
+    Gender:
+    <input type="radio" name="g"> Male
+    <input type="radio" name="g"> Female
+
+    Course:
+    <select>
+        <option>Java</option>
+        <option>Python</option>
+        <option>Web Development</option>
+    </select>
+
+    <input type="submit" value="Register">
+</form>
+
+</section>
+
+<section>
+
+<h2>Student Table</h2>
+
+<table>
+<thead>
+<tr>
+<th>ID</th>
+<th>Name</th>
+<th>Course</th>
+</tr>
+</thead>
+
+<tbody>
+<tr>
+<td>1</td>
+<td>Kalyani</td>
+<td>Web Development</td>
+</tr>
+
+<tr>
+<td>2</td>
+<td>Sneha</td>
+<td>Java</td>
+</tr>
+</tbody>
+
+<tfoot>
+<tr>
+<td colspan="3">Student Data</td>
+</tr>
+</tfoot>
+
+</table>
+
+</section>
+
+<footer>
+<p>© 2026 My Website</p>
+</footer>
+
+</body>
+</html>
